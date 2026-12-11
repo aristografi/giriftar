@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giriftar — Sanat Galerisi ve Satış</title>
+  <style>
+    :root {
+      --kagit: #f8f7f4;
+      --murekkep: #141414;
+      --gri: #5c5852;
+      --cizgi: #dedad2;
+      --kart: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--kagit);
+      color: var(--murekkep);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+    }
+    .kapsayici {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--cizgi);
+      padding-bottom: 24px;
+      margin-bottom: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+    }
+    .marka h1 {
+      margin: 0;
+      font-size: 36px;
+      letter-spacing: 2px;
+      font-weight: normal;
+    }
+    .marka p {
+      margin: 6px 0 0;
+      color: var(--gri);
+      font-family: sans-serif;
+      font-size: 14px;
+    }
+    nav a {
+      margin-left: 20px;
+      color: var(--murekkep);
+      text-decoration: none;
+      font-family: sans-serif;
+      font-size: 14px;
+    }
+    nav a:hover { text-decoration: underline; }
+    .bolum-baslik {
+      font-size: 24px;
+      font-weight: normal;
+      margin: 0 0 20px;
+    }
+    .vitrin {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+      margin-bottom: 64px;
+    }
+    .kart {
+      background: var(--kart);
+      border: 1px solid var(--cizgi);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .gorsel-alan {
+      aspect-ratio: 4 / 3;
+      background: #ece9e2;
+      border: 1px solid var(--cizgi);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px;
+      margin-bottom: 16px;
+      font-family: sans-serif;
+      font-size: 13px;
+      color: var(--gri);
+      overflow: hidden;
+    }
+    .gorsel-alan img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .eser-baslik {
+      margin: 0 0 8px;
+      font-size: 20px;
+      font-weight: normal;
+    }
+    .kunye {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 14px;
+      font-family: sans-serif;
+      font-size: 13px;
+      color: var(--gri);
+    }
+    .kunye li { margin-bottom: 4px; }
+    .kunye strong { color: var(--murekkep); font-weight: 600; }
+    .fiyat-satir {
+      border-top: 1px solid var(--cizgi);
+      padding-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-family: sans-serif;
+    }
+    .fiyat { font-weight: 600; font-size: 15px; }
+    button, .buton {
+      background: var(--murekkep);
+      color: var(--kagit);
+      border: 1px solid var(--murekkep);
+      padding: 9px 14px;
+      font-family: sans-serif;
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    button:hover, .buton:hover {
+      background: var(--kagit);
+      color: var(--murekkep);
+    }
+    .siparis-alani {
+      background: var(--kart);
+      border: 1px solid var(--cizgi);
+      padding: 28px;
+      max-width: 680px;
+    }
+    .form-satir { margin-bottom: 16px; }
+    label {
+      display: block;
+      font-family: sans-serif;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #bdb7ac;
+      background: var(--kagit);
+      color: var(--murekkep);
+      font-family: sans-serif;
+      font-size: 14px;
+    }
+    .bilgi-notu {
+      margin-top: 12px;
+      font-family: sans-serif;
+      font-size: 13px;
+      color: var(--gri);
+    }
+    footer {
+      margin-top: 64px;
+      padding-top: 20px;
+      border-top: 1px solid var(--cizgi);
+      font-family: sans-serif;
+      font-size: 13px;
+      color: var(--gri);
+    }
+  </style>
+</head>
+<body>
+  <div class="kapsayici">
+    <header>
+      <div class="marka">
+        <h1>GİRİFTAR</h1>
+        <p>Sanat Eserleri, Seçili Baskılar ve Koleksiyon Vitrin</p>
+      </div>
+      <nav>
+        <a href="#eserler">Eserler</a>
+        <a href="#talep">Sipariş / İletişim</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2 id="eserler" class="bolum-baslik">Seçili Eserler</h2>
+      <section class="vitrin">
+        <article class="kart">
+          <div>
+            <div class="gorsel-alan">
+              <!-- Görsel hazır olduğunda şu satırı aç: <img src="gorseller/giriftar-001.webp" alt="Giriftar #001" /> -->
+              <span>Görsel Alanı: gorseller/giriftar-001.webp</span>
+            </div>
+            <h3 class="eser-baslik">Giriftar — İz #001</h3>
+            <ul class="kunye">
+              <li><strong>Arşiv / Edisyon No:</strong> GRF-001 (Edisyon 1/10)</li>
+              <li><strong>Teknik:</strong> Pamuklu kağıt üzerine çini mürekkebi</li>
+              <li><strong>Ebat:</strong> A3 (29,7 × 42 cm)</li>
+              <li><strong>Durum:</strong> Müsait — İmzalı &amp; Sertifikalı</li>
+            </ul>
+          </div>
+          <div class="fiyat-satir">
+            <span class="fiyat">2.500 TL</span>
+            <button type="button" onclick="eserSec('Giriftar — İz #001 (GRF-001)')">Talep Oluştur</button>
+          </div>
+        </article>
+
+        <article class="kart">
+          <div>
+            <div class="gorsel-alan">
+              <!-- Görsel hazır olduğunda şu satırı aç: <img src="gorseller/giriftar-002.webp" alt="Giriftar #002" /> -->
+              <span>Görsel Alanı: gorseller/giriftar-002.webp</span>
+            </div>
+            <h3 class="eser-baslik">Giriftar — İz #002</h3>
+            <ul class="kunye">
+              <li><strong>Arşiv / Edisyon No:</strong> GRF-002 (Tekil Eser)</li>
+              <li><strong>Teknik:</strong> Kağıt üzerine mürekkep ve lavi</li>
+              <li><strong>Ebat:</strong> 35 × 50 cm</li>
+              <li><strong>Durum:</strong> Müsait — İmzalı &amp; Sertifikalı</li>
+            </ul>
+          </div>
+          <div class="fiyat-satir">
+            <span class="fiyat">4.200 TL</span>
+            <button type="button" onclick="eserSec('Giriftar — İz #002 (GRF-002)')">Talep Oluştur</button>
+          </div>
+        </article>
+
+        <article class="kart">
+          <div>
+            <div class="gorsel-alan">
+              <!-- Görsel hazır olduğunda şu satırı aç: <img src="gorseller/giriftar-003.webp" alt="Giriftar #003" /> -->
+              <span>Görsel Alanı: gorseller/giriftar-003.webp</span>
+            </div>
+            <h3 class="eser-baslik">Giriftar — İz #003</h3>
+            <ul class="kunye">
+              <li><strong>Arşiv / Edisyon No:</strong> GRF-003 (Edisyon 1/15)</li>
+              <li><strong>Teknik:</strong> Arşiv kâğıdına yüksek çözünürlük baskı</li>
+              <li><strong>Ebat:</strong> A3 (29,7 × 42 cm)</li>
+              <li><strong>Durum:</strong> Müsait — İmzalı &amp; Sertifikalı</li>
+            </ul>
+          </div>
+          <div class="fiyat-satir">
+            <span class="fiyat">1.800 TL</span>
+            <button type="button" onclick="eserSec('Giriftar — İz #003 (GRF-003)')">Talep Oluştur</button>
+          </div>
+        </article>
+      </section>
+
+      <h2 id="talep" class="bolum-baslik">Sipariş Talebi ve İletişim</h2>
+      <section class="siparis-alani">
+        <form onsubmit="talepHazirla(event)">
+          <div class="form-satir">
+            <label for="secili-eser">İlgilenilen Eser</label>
+            <input id="secili-eser" type="text" value="Giriftar — İz #001 (GRF-001)" required />
+          </div>
+          <div class="form-satir">
+            <label for="cerceve">Sunum Tercihi</label>
+            <select id="cerceve">
+              <option value="Çerçevesiz (Rulo / Düz Koruma)">Çerçevesiz (Rulo / Düz Koruma)</option>
+              <option value="Siyah Ahşap Çerçeveli">Siyah Ahşap Çerçeveli</option>
+              <option value="Özel Bilgi / Soru">Özel Bilgi / Soru</option>
+            </select>
+          </div>
+          <div class="form-satir">
+            <label for="ad-soyad">Ad Soyad / İletişim Bilgisi</label>
+            <input id="ad-soyad" type="text" placeholder="Örn: adınız ve telefon veya e-posta adresiniz" required />
+          </div>
+          <div class="form-satir">
+            <label for="not-alan">Not</label>
+            <textarea id="not-alan" rows="3" placeholder="Teslimat şehri, çerçeve notu veya sorunuz..."></textarea>
+          </div>
+          <button type="submit">Talep Metnini Hazırla</button>
+          <div id="talep-cikti" class="bilgi-notu"></div>
+        </form>
+        <p class="bilgi-notu">
+          Doğrudan iletişim: <a href="mailto:iletisim@ornek-adres.com">iletisim@ornek-adres.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      Giriftar Sanat Vitrin — Tüm eserlerde arşiv/seri numarası ve orijinallik bilgisi yer alır.
+    </footer>
+  </div>
+
+  <script>
+    function eserSec(eserAdi) {
+      const girdi = document.getElementById("secili-eser");
+      girdi.value = eserAdi;
+      document.getElementById("talep").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function talepHazirla(olay) {
+      olay.preventDefault();
+      const eser = document.getElementById("secili-eser").value.trim();
+      const cerceve = document.getElementById("cerceve").value;
+      const kisi = document.getElementById("ad-soyad").value.trim();
+      const not = document.getElementById("not-alan").value.trim();
+      const ozet = `Talep: ${eser} | Tercih: ${cerceve} | Gönderen: ${kisi}` + (not ? ` | Not: ${not}` : "");
+      const cikti = document.getElementById("talep-cikti");
+      cikti.textContent = "Hazırlanan talep özeti (kopyalayıp e-posta veya mesajla gönderebilirsin): " + ozet;
+    }
+  </script>
+</body>
+</html>
